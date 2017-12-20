@@ -1,1 +1,9 @@
-Welcome to the mluukkai.github.io wiki!
+# OSX
+
+# Linux
+
+## fuksiläppäri
+
+
+
+# Windows
