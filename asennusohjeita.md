@@ -1,5 +1,6 @@
 On lukuisia tapoja asentaa node. Esim. seuraava voi auttaa
-https://gist.github.com/isaacs/579814
+https://gist.github.com/isaacs/579814 tosin fuksiläppärillä ohjeiden tiedetään aiheuttaneen ongelmia.
+
 
 Alle on koottu lisää asennusohjeita. Editoi tiedostoa tarvittaessa.
 
