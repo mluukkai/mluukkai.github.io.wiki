@@ -18,6 +18,7 @@ Alle on koottu lisää asennusohjeita. Editoi tiedostoa tarvittaessa.
 
 ## fuksiläppäri
 
+*olisi hyvä jos joku testaisi yo. ohjetta*
 
 # Windows
 
